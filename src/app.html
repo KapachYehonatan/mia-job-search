@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New jobs</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef0ee,#151716);--card:light-dark(#fff,#1f2220);--ink:light-dark(#17201b,#eef2ef);--dim:light-dark(#56615b,#a3ada7);--line:light-dark(#d6dbd8,#353a37);--accent:light-dark(#1d6b4f,#7fd0ae)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:920px;margin:auto;padding:0 max(16px,3vw) 90px}
+[hidden]{display:none!important}
+a{color:inherit}
+button,.btn{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:22px;background:none;padding:6px 16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:hover,.btn:hover{border-color:var(--ink)}
+button:disabled{cursor:default;border-color:var(--line);color:var(--dim)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:24px 12px}
+h1{font-family:"Iowan Old Style",Georgia,serif;font-weight:600;font-size:30px;margin:0}
+h1 span,.dim{color:var(--dim)}
+.bar{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:16px}.bar div{display:flex;flex-wrap:wrap;gap:6px}.bar div:empty{display:none}
+.bar button{min-height:36px;font-size:14px;color:var(--dim);padding:4px 14px}
+.bar [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{background:var(--card);border-radius:12px;overflow:hidden}
+.row{display:flex;align-items:center;gap:12px;padding:10px 6px 10px 16px;border-top:1px solid var(--line)}
+.row:first-child{border:0}
+.what{flex:1}
+.what a{font-weight:600;text-decoration:none}.what a:hover{text-decoration:underline}
+.facts{display:flex;flex-wrap:wrap;gap:0 14px;color:var(--dim);font-size:14px}
+.facts b{color:var(--accent);font-weight:600}
+.icon{width:44px;padding:0;border-color:transparent;color:var(--dim);flex:none}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+#toast{position:fixed;bottom:18px;inset-inline:16px;margin:auto;width:fit-content;background:var(--ink);color:var(--bg);padding:6px 16px;border-radius:24px;display:flex;gap:12px;align-items:center}
+#toast button{border:0;min-height:36px;padding:0;text-decoration:underline}
+</style>
+</head>
+<body>
+<main id="view"></main>
+<div id="toast" role="status" hidden></div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const PAGE = 50;
+let S = null;  // data from the server
+const U = {filters: JSON.parse(localStorage.filters || '[]'), limit: PAGE};  // state of the page itself
+
+async function call(path, body) {
+  const response = await fetch('/api/' + path, body && {method: 'POST', headers: {'X-App': '1', 'Content-Type': 'application/json'}, body: JSON.stringify(body)}).catch(() => null);
+  if (response?.ok) return response.json();
+  toast(response ? 'That did not work' : 'The app is not running. Open it again');
+  throw new Error(path);
+}
+
+// ---- Page ----
+const text = s => `<bdi ${/[א-ת]/.test(s) ? 'lang="he"' : ''}>${esc(s)}</bdi>`;
+const day = iso => new Date(iso + 'T12:00').toLocaleDateString('en-GB', {day: 'numeric', month: 'short'});
+const FACETS = [l => l.language === 'en' ? 'English' : 'Hebrew', l => l.title_group, l => l.remote ? 'Remote' : ''];
+const options = facet => [...new Set(S.leads.map(facet))].filter(Boolean).sort();
+
+const row = l => `<div class="row" data-key="${esc(l.key)}"><div class="what">
+  <a href="${esc(l.url)}" target="_blank" rel="noopener">${text(l.title)}</a>
+  <div class="facts">${[l.fresh && '<b>New</b>', l.company && text(l.company), l.remote ? 'Remote' : l.city && text(l.city), l.posted && day(l.posted),
+    l.language !== 'en' && !/[א-ת]/.test(l.title) && 'Hebrew ad', l.language === 'en' && l.asks_hebrew && 'Asks for Hebrew', l.language === 'en+he' && 'Strong English', l.url.includes('linkedin.com') && 'LinkedIn']
+    .filter(Boolean).map(f => `<span>${f}</span>`).join('')}</div></div>
+  <button class="icon" data-a="remove" aria-label="Remove: ${esc(l.title)}">${X}</button></div>`;
+
+function render() {
+  const focus = document.activeElement?.id, running = S.search === 'running';
+  // Within a kind of filter one match is enough, and every kind in use must match
+  const inUse = FACETS.map(facet => options(facet).filter(o => U.filters.includes(o)));
+  const leads = S.leads.filter(l => FACETS.every((facet, i) => !inUse[i].length || inUse[i].includes(facet(l))));
+  const more = leads.length - U.limit;
+  $('view').innerHTML = `<header><h1>New jobs <span>${leads.length || ''}</span></h1>
+      <button id="search" data-a="search" ${running ? 'disabled' : ''}>${running ? 'Searching…' : S.search === 'failed' ? 'Search failed. Try again' : 'Search'}</button></header>
+    <div class="bar">${FACETS.map(facet => `<div>${options(facet).map(o => `<button id="f-${esc(o)}" data-a="filter" data-id="${esc(o)}" aria-pressed="${U.filters.includes(o)}">${esc(o)}</button>`).join('')}</div>`).join('')}</div>
+    <div class="list">${leads.slice(0, U.limit).map(row).join('')}</div>
+    ${more > 0 ? `<div class="links"><button id="more" data-a="more">Show ${Math.min(more, PAGE)} more</button></div>` : ''}
+    ${leads.length ? '' : `<p class="dim">${running ? 'Jobs will appear here as they are found.' : 'No new jobs.'}</p>`}
+    <div class="links" style="margin-top:32px">${Object.entries(S.links).map(([name, url]) => `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a>`).join('')}
+      <a class="dim" href="/log" target="_blank">Search log</a></div>`;
+  shown = JSON.stringify(S);
+  if (focus) $(focus)?.focus({preventScroll: true});
+}
+
+// ---- Loading ----
+let shown = '', pressed = false;
+async function load() {
+  S = await call('state');
+  U.filters = U.filters.filter(f => FACETS.some(facet => options(facet).includes(f)));  // a filter that fits no job any more would hide the whole list
+}
+// The row under the mouse stays in place, and nothing is redrawn in the middle of a click
+async function refresh() {
+  await load();
+  if (pressed || JSON.stringify(S) === shown) return;
+  const hovered = document.querySelector('.row:hover'), top = hovered?.getBoundingClientRect().top;
+  render();
+  const again = hovered && document.querySelector(`[data-key="${CSS.escape(hovered.dataset.key)}"]`);
+  if (again) scrollBy(0, again.getBoundingClientRect().top - top);
+}
+async function poll() {
+  await refresh();
+  if (S.search === 'running') setTimeout(poll, 3000);
+}
+async function update() { await load(); render(); }
+
+// ---- Actions ----
+let timer, undo;
+function toast(message, back) {
+  undo = back;
+  $('toast').innerHTML = `<span>${esc(message)}</span>${back ? '<button data-a="undo">Undo</button>' : ''}`;
+  $('toast').hidden = false; clearTimeout(timer); timer = setTimeout(() => $('toast').hidden = true, 8000);
+}
+const ACT = {
+  async remove(button) {
+    const {key} = button.closest('.row').dataset;
+    await call('lead', {key, state: 'removed'}); await update();
+    toast('Removed', async () => { await call('lead', {key, state: 'new'}); await update(); });
+  },
+  more() { U.limit += PAGE; render(); },
+  filter({dataset: {id}}) {
+    U.filters = U.filters.includes(id) ? U.filters.filter(f => f !== id) : [...U.filters, id];
+    localStorage.filters = JSON.stringify(U.filters); render();
+  },
+  async search() { await call('search', {}); await update(); setTimeout(poll, 3000); },
+  undo() { $('toast').hidden = true; undo?.(); },
+};
+document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b) ACT[b.dataset.a](b); });
+addEventListener('pointerdown', () => pressed = true);
+addEventListener('pointerup', () => pressed = false);
+addEventListener('pointercancel', () => pressed = false);
+
+(async () => {
+  await update();
+  // One search a day starts by itself
+  if (S.search === 'running') setTimeout(poll, 3000);
+  else if (!S.searched_today) ACT.search();
+})();
+</script>
+</body>
+</html>

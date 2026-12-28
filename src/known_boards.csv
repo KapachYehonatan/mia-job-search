@@ -1,0 +1,412 @@
+source,slug,company,jobs
+ashby,1password,Apono,6
+ashby,april,april,1
+ashby,bay,Bay,3
+ashby,beach-bum,Beach Bum,1
+ashby,better-mortgage,Better,0
+ashby,candex,Candex Technologies,3
+ashby,chamelio,Chamelio,5
+ashby,contrast-security,Contrast Security Israel,0
+ashby,cytora.com,Cytora,0
+ashby,empathy,Empathy,6
+ashby,finout,Finout,3
+ashby,glow,glow,7
+ashby,honeybook,HoneyBook,9
+ashby,huskeys,Huskeys,5
+ashby,incrmntal,INCRMNTAL,4
+ashby,irregular,Irregular,7
+ashby,lemonade,Lemonade,21
+ashby,loora,Loora,2
+ashby,mend-io,Mend.io,5
+ashby,nest-health,Nest Health,0
+ashby,ora,Ora,9
+ashby,pinecone,Pinecone,1
+ashby,pointfive,Pointfive,5
+ashby,rewind,Rewind,0
+ashby,semperis,Semperis,6
+ashby,sensi-ai,Sensi.ai,5
+ashby,shield,Shield,1
+ashby,simply,Simply,10
+ashby,sisense,Sisense,1
+ashby,snappy,Snappy Gifts,1
+ashby,unit,Unit Finance,1
+ashby,verint,Verint Systems,0
+ashby,wonderful,Wonderful,20
+ashby,zafran-security,Zafran Security,8
+comeet,365scores/B3.006,365Scores,9
+comeet,8fig/08.004,8fig,3
+comeet,ACS/14.000,ACS Motion Control,13
+comeet,Bookaway/64.006,Bookaway,1
+comeet,Cellebrite/C3.00F,Cellebrite,8
+comeet,Ceragon/D3.003,Ceragon Networks,9
+comeet,Claroty/F2.004,Claroty,12
+comeet,Orca-AI/86.003,Orca AI,3
+comeet,Orpak/65.001,Orpak Systems,1
+comeet,SolarEdge/71.00A,SolarEdge Technologies,35
+comeet,Surecomp/24.00E,Surecomp,1
+comeet,activefence/D5.005,ActiveFence,13
+comeet,agora/08.007,Agora,4
+comeet,ai21/E6.001,AI21 Labs,2
+comeet,airobotics/AA.005,Airobotics,20
+comeet,aitechsystems/88.004,Aitech,3
+comeet,aka_food/79.00D,AKA FOODS,1
+comeet,akeyless/27.006,AKEYLESS,6
+comeet,almalasers/67.006,Alma Lasers,5
+comeet,altair-semi/88.003,Altair,11
+comeet,anchorfintech/87.00D,Anchor,4
+comeet,aquasec/91.001,Aqua Security,3
+comeet,aradtec/48.00E,Arad,0
+comeet,arbe/C6.001,Arbe,7
+comeet,arpeely/57.001,Arpeely,13
+comeet,artlist/85.003,Artlist,8
+comeet,atera/63.00B,Atera Networks,1
+comeet,augmedics/26.00C,AugMedics,0
+comeet,autobrains/57.004,Autobrains,1
+comeet,beamr/A9.00B,Beamr,0
+comeet,beehero/78.00E,BeeHero,0
+comeet,beewise/0B.001,Beewise,2
+comeet,bgtechs/E6.00D,BlueGreen Water Technologies,1
+comeet,biocatch/03.00E,BioCatch,13
+comeet,birdaero/97.006,BIRD Aerosystems,11
+comeet,blockaid/69.00B,Blockaid,2
+comeet,bondsports/F7.009,Bond Sports,2
+comeet,bounce/E9.00C,Bounce,2
+comeet,brandshield/13.002,BrandShield,2
+comeet,bridgewise/F9.009,BridgeWise,9
+comeet,browzwear/03.000,Browzwear,0
+comeet,cardinalops/66.005,CardinalOps,0
+comeet,cardosystems/F2.003,Cardo Systems,5
+comeet,ceva/76.005,CEVA,16
+comeet,chaoslabs/E8.007,Chaos Labs,0
+comeet,chargeflow/29.001,Chargeflow,1
+comeet,checkmarx/C0.008,Checkmarx,1
+comeet,classiq/F7.008,Classiq Technologies,10
+comeet,clinch/42.007,Clinch,3
+comeet,cognyte/F2.009,Cognyte,8
+comeet,commbox/0A.001,CommBox,2
+comeet,comunix/86.006,Comunix,0
+comeet,convergebio/CA.00D,Converge Bio,2
+comeet,coralogix/06.004,Coralogix,5
+comeet,coro/08.00A,Coro,0
+comeet,crossriver/C7.00F,Cross River Technologies,16
+comeet,ctera/A0.003,CTERA Networks,1
+comeet,cycode/A8.00D,Cycode,3
+comeet,cyera/17.008,Cyera,28
+comeet,cymotive/F1.008,CYMOTIVE Technologies,1
+comeet,cynet/33.00D,Cynet,2
+comeet,cynomi/F9.00F,Cynomi,0
+comeet,daisy/67.002,Daisy,2
+comeet,dataloop/B5.00A,Dataloop,0
+comeet,dealhub/86.005,DealHub,18
+comeet,deepdub/E7.00C,deepdub,0
+comeet,directeam/29.008,Directeam,3
+comeet,draftt/3A.00F,Draftt,3
+comeet,driivz/C4.00B,Driivz,0
+comeet,drivenets/72.006,DriveNets,40
+comeet,duve/58.00D,Duve,2
+comeet,earnix/93.00B,Earnix,12
+comeet,eitanmedical/C6.00F,Eitan Medical,9
+comeet,elmomc/B3.00F,Elmo Motion Control,2
+comeet,enercon/A4.00D,Enercon,9
+comeet,exco/F0.005,EX.CO,1
+comeet,exodigo/89.005,Exodigo,5
+comeet,fabric/52.009,Fabric,0
+comeet,fetcherr/68.006,Fetcherr,18
+comeet,final/C0.009,Final,6
+comeet,fire-arc/18.009,FireArc,0
+comeet,firebolt/26.004,Firebolt,0
+comeet,firefly/39.000,Firefly,0
+comeet,fivesigma/07.008,Five Sigma,2
+comeet,flo_optics/EA.00E,flo Optics,4
+comeet,fullpath/54.002,FullPath,11
+comeet,fundguard/37.002,FundGuard,0
+comeet,gett/A0.002,Gett,7
+comeet,gigaspaces/C5.00E,GigaSpaces Technologies,0
+comeet,gilat/39.005,Gilat Satellite Networks,2
+comeet,gk8/E8.000,GK8,0
+comeet,gloat/E5.000,Gloat,4
+comeet,global-e/62.002,Global-e,10
+comeet,grip/A8.001,Grip Security,0
+comeet,groundcover/88.008,Groundcover,10
+comeet,guardio/57.000,Guardio,14
+comeet,guesty/10.000,Guesty,13
+comeet,h2pro/A7.001,H2Pro,0
+comeet,holisto/76.001,Holisto,2
+comeet,hub-technologies/07.00F,HUB Cyber Security,0
+comeet,hunters/67.007,Hunters,0
+comeet,hyperguest/09.00B,HyperGuest,3
+comeet,ilyon/42.00A,Ilyon Dynamics,1
+comeet,imagen-ai/78.00F,Imagen,2
+comeet,imagry/B7.00F,Imagry,3
+comeet,incredibuild/66.00F,Incredibuild,4
+comeet,infinidat/D6.003,INFINIDAT,14
+comeet,innoviz/52.004,Innoviz Technologies,3
+comeet,insightec/4A.004,Insightec,8
+comeet,intango/68.000,Intango,2
+comeet,inziv/78.001,InZiv,0
+comeet,ionix/08.003,IONIX,6
+comeet,ironscales/1A.007,IRONSCALES,3
+comeet,island/09.00A,Island,14
+comeet,jether-energy/87.001,Jether Energy,1
+comeet,jifiti/47.005,Jifiti,2
+comeet,justt/36.001,Justt,0
+comeet,kaltura/E2.00D,Kaltura,13
+comeet,kayhut/F0.00B,KayHut,2
+comeet,kendago/49.00E,Kendago,5
+comeet,kissterra/75.00A,Kissterra,3
+comeet,kmslh/97.008,KMS Lighthouse,3
+comeet,landacorp/A4.000,Landa Digital Printing,2
+comeet,legitsecurity.com/37.004,Legit Security,0
+comeet,leverate/02.004,Leverate,1
+comeet,lili/A6.009,Lili,0
+comeet,liveu/90.00C,LiveU,2
+comeet,locusview/25.002,Locusview,0
+comeet,lsports/26.002,LSports,3
+comeet,lumenis/A1.00C,Lumenis,14
+comeet,lumus/62.00F,Lumus,1
+comeet,lusha/73.00B,Lusha,11
+comeet,majesticlabs/AA.004,Majestic Labs,9
+comeet,matific/62.000,Matific,0
+comeet,mazebolt/A7.00C,MazeBolt,6
+comeet,mdclone/66.004,MDClone,1
+comeet,megoafek/7A.003,Mego Afek,7
+comeet,mentee_robotics/6A.002,Mentee Robotics,14
+comeet,mitiga/26.00B,Mitiga,2
+comeet,moonshot/87.005,Moonshot Marketing,1
+comeet,morphisec/65.00C,Morphisec,2
+comeet,mprest/38.005,mPrest,9
+comeet,nanox/43.00F,Nanox AI,2
+comeet,naturalint/71.001,Natural Intelligence,8
+comeet,navina/E6.00C,Navina Technologies,8
+comeet,nextsilicon/18.007,NextSilicon,10
+comeet,nominal/E8.003,Nominal,1
+comeet,notraffic/1A.00F,NoTraffic,11
+comeet,novidea/E5.00A,Novidea Software,0
+comeet,okoora/85.00C,Okoora,10
+comeet,onebeat/0A.000,Onebeat,0
+comeet,onestep/79.007,OneStep,0
+comeet,onezerobank/36.00A,ONE ZERO Digital Bank,17
+comeet,optibus/D1.00C,Optibus,3
+comeet,orbit_communication_systems/2B.008,Orbit,11
+comeet,oriient/EA.005,Oriient,14
+comeet,overwolf/B1.001,Overwolf,4
+comeet,panaya/61.00C,Panaya,0
+comeet,panorays/97.00D,Panorays,1
+comeet,pentera/C5.00D,Pentera,17
+comeet,percepto/44.000,Percepto,0
+comeet,personetics/83.00A,Personetics Technologies,5
+comeet,pipl/22.008,Pipl,0
+comeet,pixellot/BA.00B,Pixellot,2
+comeet,plainid/C4.00C,PlainID,5
+comeet,playstudios/E2.00B,Playstudios,0
+comeet,plus500/A1.00F,Plus500,15
+comeet,prismaphotonics/18.00C,Prisma Photonics,5
+comeet,proteantecs/D5.00E,proteanTecs,10
+comeet,quicklizard/C9.004,Quicklizard,3
+comeet,radcom/1A.003,RADCOM,4
+comeet,railvision/84.000,Rail Vision,0
+comeet,rapyd/73.00E,Rapyd Financial Network,8
+comeet,razorlabs/A5.002,Razor Labs,3
+comeet,reco/3A.00D,Reco,0
+comeet,retym/C6.003,Retym,12
+comeet,risecodes/A9.000,Rise,6
+comeet,scopiolabs/87.00C,Scopio Labs,2
+comeet,scylladb/E4.006,ScyllaDB,3
+comeet,scytale/2A.009,Scytale AI,2
+comeet,sedric/0A.00F,Sedric,2
+comeet,seemplicity/67.00D,Seemplicity,1
+comeet,sentrycs/88.002,Sentrycs,15
+comeet,shopic/E6.002,Shopic,0
+comeet,sidelines/0B.00D,Sidelines,6
+comeet,silverfort/54.007,Silverfort,9
+comeet,skai/22.00A,Skai,2
+comeet,smart-shooter/0B.00A,Smart Shooter,9
+comeet,sodastream/40.008,SodaStream,9
+comeet,solidus-tech/B8.006,Solidus,3
+comeet,spines/2B.001,Spines,9
+comeet,stampli/F6.007,Stampli,1
+comeet,start.io/b2.004,Start.io,1
+comeet,streamsecurity/39.008,Stream.Security,0
+comeet,supercom/46.00A,Alvarion Technologies,1
+comeet,superplay/28.003,SuperPlay,11
+comeet,sygnia/78.00A,Sygnia,9
+comeet,syqe/F1.00C,Syqe Medical,0
+comeet,sysaid/43.00A,SysAid,1
+comeet,tailorbrands/94.009,Tailor Brands,4
+comeet,taranis/34.003,Taranis,0
+comeet,tastewise/F8.000,Tastewise,0
+comeet,thetaray/72.00F,ThetaRay,0
+comeet,tikalk/68.00C,Tikal,5
+comeet,toka/46.00D,Toka,5
+comeet,travelbooster/37.00B,TravelBooster,3
+comeet,trieye/A6.00E,TriEye,4
+comeet,trigo/A6.005,Trigo,2
+comeet,tymely/28.009,Tymely,0
+comeet,ultra/E3.004,Ultra Information Solutions,1
+comeet,upstream/E4.003,Upstream Security,4
+comeet,utila/D9.00F,Utila,5
+comeet,uveye/92.00F,UVeye,3
+comeet,vastdata/43.001,VAST Data,40
+comeet,vectoriousmedtech/68.003,Vectorious Medical Technologies,1
+comeet,versatile/3A.00A,Versatile,0
+comeet,viber/04.002,Viber,2
+comeet,voyantis/86.00B,Voyantis,3
+comeet,waterfall-security/C7.009,Waterfall Security Solutions,5
+comeet,weski/F8.00C,WeTrip,5
+comeet,wiliot/F6.003,Wiliot,7
+comeet,wsc-sports/93.007,WSC Sports Technologies,2
+comeet,xtend/85.00A,XTEND,7
+comeet,xyte/67.00F,Xyte,0
+comeet,youappi/C9.00B,YouAppi,1
+comeet,zencity/56.00B,Zencity,1
+comeet,zenity/19.000,Zenity,9
+comeet,zeronetworks/39.00F,Zero Networks,10
+comeet,zesty/06.000,Zesty,2
+greenhouse,Coinbase,Coinbase Israel,1
+greenhouse,TripActions,Navan,11
+greenhouse,accessibe,accessiBe,1
+greenhouse,aidocmedical,Aidoc,31
+greenhouse,alta,Alta,6
+greenhouse,apiiro,apiiro,4
+greenhouse,appsflyer,AppsFlyer,17
+greenhouse,ashleydigital,Resident Home,5
+greenhouse,asteralabs,Astera Labs Israel,45
+greenhouse,augury,Augury,1
+greenhouse,axonius,Axonius,10
+greenhouse,bigid,BigID,4
+greenhouse,bringg,Bringg,0
+greenhouse,capitolis,Capitolis,0
+greenhouse,catonetworks,Cato Networks,44
+greenhouse,connecteam,Connecteam,16
+greenhouse,crossriverbank,Cross River Technologies,1
+greenhouse,datadog,Datadog,2
+greenhouse,datarails,DataRails,2
+greenhouse,daylightsecurity,Daylight,10
+greenhouse,definiumtherapeutics,Minded Medicine,0
+greenhouse,descope,Descope Technologies,1
+greenhouse,duda,Duda,1
+greenhouse,elastic,Elastic Technologies Israel,3
+greenhouse,enigmaio,Enigma,0
+greenhouse,fireblocks,Fireblocks,7
+greenhouse,forter,Forter,3
+greenhouse,galaxydigitalservices,GK8,0
+greenhouse,gongio,Gong.io,6
+greenhouse,guardz,Guardz,2
+greenhouse,highmetric,NewRocket,0
+greenhouse,icapitalnetwork,iCapital,0
+greenhouse,imubit,Imubit,0
+greenhouse,jfrog,JFrog,21
+greenhouse,jwp,Connatix,0
+greenhouse,lightricks,Lightricks,0
+greenhouse,mediaforceltd,Media Force,4
+greenhouse,mixtiles,Mixtiles,9
+greenhouse,myheritage,MyHeritage,6
+greenhouse,nice,NICE,17
+greenhouse,orcasecurity,Orca Security,2
+greenhouse,pagaya,Pagaya,0
+greenhouse,pagayais,Pagaya,9
+greenhouse,payoneer,Payoneer Global,23
+greenhouse,pendo,Pendo,2
+greenhouse,peptilogics,Pepticore,0
+greenhouse,pingidentity,Spike,2
+greenhouse,placerlabs,Placer.ai,5
+greenhouse,quanthealth,QuantHealth,1
+greenhouse,riskified,Riskified,21
+greenhouse,safebreach,SafeBreach,8
+greenhouse,saltsecurity,Salt Security,2
+greenhouse,scaleops,ScaleOps,41
+greenhouse,seatgeek,SeatGeek,0
+greenhouse,similarweb,SimilarWeb,16
+greenhouse,sweetsecurity,Sweet Security,3
+greenhouse,taboola,Taboola,6
+greenhouse,tenableinc,Tenable,3
+greenhouse,tipaltisolutions,Tipalti,5
+greenhouse,tokensecurity,Token Security,2
+greenhouse,toriihq,Torii Labs,0
+greenhouse,torq,torq,3
+greenhouse,transmitsecurity,Transmit Security,3
+greenhouse,venncity,Venn,5
+greenhouse,verifone,Verifone,2
+greenhouse,via,Via.ai,23
+greenhouse,wolt,Wolt,9
+greenhouse,worldquant,WorldQuant,4
+greenhouse,yotpo,Yotpo,3
+greenhouse,zoominfo,ZoomInfo,0
+greenhouse,zscaler,Zscaler Israel,1
+lever,CYE,CYE,10
+lever,cloudinary,Cloudinary,8
+lever,d-fendsolutions,D-Fend Solutions,26
+lever,lendbuzz,Lendbuzz,4
+lever,logz,Logz.io,2
+lever,oddin,oddin,0
+lever,palantir,Palantir,0
+lever,parallelwireless,Parallel Wireless,22
+lever,smarsh,TeleMessage,0
+smartrecruiters,CheckPointSoftwareTechnologies2,Check Point Software Technologies,39
+smartrecruiters,InsightsLearningDevelopmentLtd,enSights,0
+smartrecruiters,TheNielsenCompany,Nielsen,0
+workable,anzu,Anzu.io,0
+workable,autofleet,AutoFleet,5
+workable,exai-bio,EXAI,0
+workable,humanz,Humanz,3
+workable,sense,SENSE,0
+workable,spines,Spines,0
+workable,tat-technologies-ltd,TAT Technologies,3
+workable,trustmi,Trustmi,0
+workable,usemate,CheckMate,0
+workday,abbott.wd5.myworkdayjobs.com/abbottcareers,Abbott,7
+workday,accenture.wd103.myworkdayjobs.com/AccentureCareers,Accenture,3
+workday,att.wd1.myworkdayjobs.com/ATTGeneral,AT&T,0
+workday,att.wd1.myworkdayjobs.com/ATTcollege,AT&T,0
+workday,att.wd1.myworkdayjobs.com/Cricket,AT&T,0
+workday,autodesk.wd1.myworkdayjobs.com/Ext,Autodesk,0
+workday,bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA,Becton Dickinson,0
+workday,crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers,Crowdstrike Israel R D,7
+workday,digitalturbine.wd501.myworkdayjobs.com/Digital_Turbine_External_Careers,Digital Turbine,3
+workday,doubleverify.wd5.myworkdayjobs.com/DV_Careers,DoubleVerify,5
+workday,ferring.wd3.myworkdayjobs.com/Ferring,Ferring Pharmaceuticals,5
+workday,ffive.wd5.myworkdayjobs.com/f5jobs,F5 Networks,1
+workday,finastra.wd3.myworkdayjobs.com/FINC,Finastra,0
+workday,flextronics.wd1.myworkdayjobs.com/Careers,Flex,11
+workday,fluenceenergy.wd12.myworkdayjobs.com/fluenceenergy-jobs,Fluence,0
+workday,flybreeze.wd503.myworkdayjobs.com/Breeze_Airways,Breeze,0
+workday,genesys.wd1.myworkdayjobs.com/Genesys,Genesys,2
+workday,illumina.wd1.myworkdayjobs.com/illumina-careers,Illumina,1
+workday,illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting,Illumina,0
+workday,innocap.wd10.myworkdayjobs.com/Innocap-External-Career-Site,Innocap,0
+workday,jabil.wd5.myworkdayjobs.com/Jabil_Careers,Jabil,0
+workday,lnw.wd5.myworkdayjobs.com/SciPlayExternalCareersSite,SciPlay,3
+workday,mastercard.wd1.myworkdayjobs.com/CorporateCareers,Mastercard,1
+workday,mavenir.wd1.myworkdayjobs.com/Mavenir_Careers,Mavenir,0
+workday,mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas,MKS Instruments,0
+workday,motorolasolutions.wd5.myworkdayjobs.com/Careers,Motorola Solutions,10
+workday,msd.wd5.myworkdayjobs.com/SearchJobs,Merck,1
+workday,ncratleos.wd1.myworkdayjobs.com/ext_apacatleos,NCR Corporation,0
+workday,ncratleos.wd1.myworkdayjobs.com/ext_atleos_us,NCR Corporation,0
+workday,ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos,NCR Corporation,0
+workday,nttglobaldatacenters.wd501.myworkdayjobs.com/External,NTT,0
+workday,paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers,Palo Alto Networks,109
+workday,proofpoint.wd5.myworkdayjobs.com/proofpointcareers,Proofpoint,0
+workday,ptc.wd1.myworkdayjobs.com/PTC,PTC,0
+workday,redhat.wd5.myworkdayjobs.com/jobs,Red Hat,0
+workday,sailpoint.wd1.myworkdayjobs.com/SailPoint,SailPoint,0
+workday,sandvik.wd3.myworkdayjobs.com/cimatron-jobs,Cimatron,0
+workday,tricentis.wd1.myworkdayjobs.com/Tricentis_Careers,Tricentis Israel,0
+workday,uniphore.wd503.myworkdayjobs.com/Uniphore,Uniphore,0
+workday,verily.wd1.myworkdayjobs.com/Verily_Careers,Verily Israel,0
+workday,visa.wd5.myworkdayjobs.com/Visa,Visa,0
+workday,workday.wd5.myworkdayjobs.com/Workday,Paradox,10
+workday,zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp,ZOLL Medical,5
+page,https://career.yes.co.il/,Yes,4
+page,https://che.org.il/%d7%9e%d7%9b%d7%a8%d7%96%d7%99%d7%9d-%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d-%d7%95%d7%a7%d7%95%d7%9c-%d7%a7%d7%95%d7%a8%d7%90/%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d/,Council for Higher Education in Israel,5
+page,https://hr.technion.ac.il/positions/,Technion – Israel Institute of Technology,55
+page,https://sola.security/careers/,Sola Security,1
+page,https://wingate.org.il/%D7%9C%D7%95%D7%97-%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/?career_type=1779&career_location=&career_jobtype=,Wingate Institute,17
+page,https://www.beitberl.ac.il/about-information/jobs-new/,HaMidrasha,7
+page,https://www.g-med.info/careers,G-Med,3
+page,https://www.geva.co.il/wanted/,Yoel Geva,1
+page,https://www.israelbar.biz/halishka_vehmechozot/lishkat_orche_din/droshim_israelbar/,Israel Bar Association,13
+page,https://www.myosef.org.il/council_services/info/bids/,Ma'ale Yosef Regional Council,7
+page,https://www.pitchonlev.org.il/people/#careers_section,Pitchon Lev,15
+page,https://www.smkb.ac.il/staff/resources/jobs/,Kibbutzim College of Education,6
+comeet,keshet/26.009,Keshet,16

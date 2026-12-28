@@ -1,0 +1,57 @@
+{
+  "title_groups": {
+    "Editing": ["\\b(sub-?)?editor", "\\bediting\\b", "proofread", "copy ?edit", "\\b[וה]?עור(ך|כ)", "\\b[וה]?עריכ", "הגה(ה|ת)", "מגיה"],
+    "Publishing": ["\\bpublishing\\b", "\\bpublications?\\b", "^(assistant |associate )?publisher$", "\\bbook (publicist|designer|production|marketing|rights|scout)", "\\bliterary (agent|scout|assistant|manager)", "(מנהל|רכז|אחראי|מתאמ|מפיק|עוזר)\\S*( ?/ ?\\S+)? ה?הוצאה לאור", "\\bלקטור"],
+    "Journalism": ["journalis", "\\breporter", "correspondent", "columnist", "newsroom", "\\bnews\\b", "newsletter", "עיתונא", "עיתונות", "תחקירן", "תחקירנ", "\\bחדשות", "מגזין", "\\bכתב(ת\\b|[/.\\\\]ת\\b|$)(?!.{0,3}טכני)"],
+    "Translation": ["translat", "\\binterpreter", "transcri", "caption", "locali[sz]ation", "subtitl", "linguist", "\\blanguage (specialist|expert|lead|manager|quality|review|consultant)", "מתרג", "מתורגמ", "תרגום", "מתמלל", "תמלול", "כתוביות", "לשוני", "בלשן"],
+    "Writing": ["(?<!under)writer", "\\bwriting\\b", "copywrit", "(screen|script)writ", "\\bcopy (lead|manager|chief|director|specialist)", "head of copy", "storytell", "narrative", "blogger", "documentation (spec|manag|lead|coord|engineer)", "technical (author|communicat)", "knowledge base", "\\bgrants? (manag|spec|coord|officer|associate)", "\\bproposal (manag|spec|coord|lead)", "\\b[וה]?כותב", "\\b[וה]?כתיב", "תיעוד טכני", "\\bכתב(?! ?ה?(עת|יד))", "קופי(רייט|\\b)", "תסריט", "נאומ", "\\bניסוח", "קולות קוראים"],
+    "Communications": ["^(?!marketing).*(\\bpr\\b|public relations|media relations)", "internal comm", "\\bpress (officer|secretary|office)", "spokes(person|man|woman)", "(?<!תקשורת ו)דוברות", "\\bה?דובר([/.\\\\]ת)?(?=\\s|$)(?!\\s+(ה?אנגלית|עברית|שפ))", "יחסי ציבור", "יח[\"״']+צ", "תקשורת פנים",
+      "^(?!.*(market|שיווק|מרקום)).*(\\bcommunications? (manag|director|spec|lead|coord|officer|associate|advis|strateg|expert|consult|intern\\b|assistant|project)|(head|director|vp|manager|vice president),? (of )?(\\S+ (&|and) )?communications|(corporate|external|strategic|science|executive) communications?|\\bו?רכז\\S* תקשורת|תקשורת תאגידית|(יועצ?\\S*|אסטרטג\\S*) תקשורת)"],
+    "Content": ["^(?!.*(\\btraining|\\blearning|instructional|\\boperations|commerce|הדרכה|מדריכ|למידה|תפעול|איקומרס|לאתר אונליין|אפליקצי)).*(\\bcontent\\b|\\beditorial\\b|תוכן|social media|\\bsocial (manag|lead|spec|strateg|coord)|סושיאל|מדיה חברתית|רשתות חברתיות)"]
+  },
+  "exclude_titles": [
+    "עור(כ|ך)\\S*( ?/ ?\\S+)? +ה?דין", "עו[\"״'׳]+ד", "(עור(כ|ך)|עריכ)\\S*( ?/ ?\\S+)? (וי?די?או|מסחרי|פטנט|מעגל|נתונ|מכרז|תוכנית|ביטוח|סרט)",
+    "וידי?או", "video", "\\bfilm", "photo", "motion", "\\bgis\\b", "\\bpcb\\b", "\\blayout\\b", "bookkeep", "book ?keeper", "booking",
+    "מחלק\\S* עיתונ", "דוברי", "דוברת", "התחדשות", "תביעות", "מכירות", "מוקד", "כתב שירות", "תיקי הרכבה", "לתוכן ה", "דלג", "skip to",
+    "content (security|delivery|moderat|review|platform|engineer|compliance)", "^(?!.*\\bmanager).*creator", "\\bugc\\b", "streamer", "^(?!.*(מנהל|סושיאל)).*יוצר\\S* תוכן", "ויזואלי", "\\bvisual",
+    "מאגרי מידע", "הזנת נתונים", "תיקי? לקוחות", "מרכז יום", "שיקום", "^(?!.*רכז תקשורת).*איש צוות", "publisher (bd|business|success|op|growth|support|develop|account|partner)", "\\bnews (product|feed)", "newsroom engineer",
+    "\\b(software|backend|frontend|full.?stack|data|qa|devops|platform|security|hardware|algorithm|machine learning|ml|ai)\\b.{0,20}\\b(engineer|developer|architect|scientist)",
+    "arabic|french|german|spanish|italian|dutch|japanese|korean|chinese|mandarin|portuguese|polish|russian|turkish|hindi|hindu|telugu|thai|tagalog|irish|latvian|slovak|serbian|romanian|persian|farsi|braj|swedish|danish|norwegian|finnish|czech|greek|hungarian|vietnamese|\\bvi vn\\b|indonesian|ukrainian|bengali|tamil|urdu|catalan|croatian|bulgarian|biling",
+    "ערבית|רוסית|צרפתית|ספרדית|גרמנית|איטלקית|פורטוגזית|פרסית|אמהרית|סינית|טורקית|אוקראינית",
+    "volunteer", "מתנדב", "head of product", "english (to|into|>|<>|-) ?(?!hebrew)\\w+", "קלדנ", "\\bu\\.?s\\.?[ -](based|bureau)", "(unified|data|network|security|satellite|wireless)\\S* (and |& )?communications?", "communications and spokesperson", "\\bdatabase", "paid social", "general application", "open application", "spontaneous", "don.t see"
+  ],
+  "exclude_companies": ["mercor", "invisible", "micro1", "dataannotation", "mindrift", "outlier", "begun", "synthires", "quik hire", "crossing hurdles", "\\btoloka", "\\bturing\\b", "sme careers", "volga partners", "\\btsmg\\b", "summa linguae"],
+  "exclude_gigs": ["\\bai\\b.{0,12}train", "expert opportunity", "anonymi[sz]ation"],
+  "max_age_days": 90,
+  "queries": [
+    "תוכן", "כותב", "כתיבה", "עורך", "עריכה", "הגהה", "כתב", "עיתונות", "מגזין", "קופירייטר", "תסריטאי", "תרגום", "מתרגם", "תמלול", "הוצאה לאור",
+    "תקשורת", "דובר", "יחסי ציבור", "סושיאל", "מדיה", "editor", "writer", "writing", "content", "communications", "publishing", "social media", "translator"
+  ],
+  "career_pages": {
+    "Haaretz": "https://www.haaretz.com/2026-07-15/ty-article-timeline/.free/jobs-at-haaretz/0000019f-6555-d0b9-ab9f-777d19920000",
+    "The Jerusalem Post": "https://www.jpost.com/jpost-jobs",
+    "i24NEWS": "https://www.i24news.tv/he/career",
+    "Koren Publishers": "https://korenpub.co.il/pages/jobs",
+    "Weizmann Institute": "https://www.weizmann.ac.il/career/en/jobs",
+    "Israel Hayom": "https://www.israelhayom.co.il/careers",
+    "Epoch": "https://epoch.org.il/drushim/",
+    "ערוץ 2000": "https://www.tv2000.co.il/jobs",
+    "Niv Publishing": "https://nivbook.co.il/careers/",
+    "Steimatzky": "https://www.steimatzky.co.il/jobs",
+    "מטח": "https://cet.ac.il/jobs/",
+    "מכון דוידסון": "https://davidson.org.il/jobs/",
+    "Israel Democracy Institute": "https://www.idi.org.il/about/jobs/",
+    "Eretz Israel Museum": "https://www.eretzmuseum.org.il/דרושים/"
+  },
+  "extra_boards": [
+    ["bamboohr", "jewishnewssyndicate"], ["nbn", ""], ["secret_tel_aviv", ""],
+    ["janglo", "writing"], ["janglo", "marketing"], ["janglo", "socialmedia"],
+    ["himalayas", ""], ["remotive", ""], ["weworkremotely", "remote-jobs"], ["weworkremotely", "categories/remote-sales-and-marketing-jobs"],
+    ["weworkremotely", "categories/all-other-remote-jobs"]
+  ],
+  "search_links": {
+    "LinkedIn, Israel": "https://www.linkedin.com/jobs/search/?keywords=editor%20OR%20writer%20OR%20content%20OR%20communications%20OR%20publishing&location=Israel&f_TPR=r604800",
+    "LinkedIn, remote": "https://www.linkedin.com/jobs/search/?keywords=editor%20OR%20writer%20OR%20content%20OR%20communications%20OR%20publishing&f_WT=2&location=Israel&f_TPR=r604800",
+    "AllJobs": "https://www.alljobs.co.il/SearchResultsGuest.aspx?page=1&position=&type=&freetxt=editor&city=&region="
+  }
+}
