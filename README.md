@@ -1,4 +1,4 @@
-# Job search
+# Mia Jobia
 
 Finds open jobs in editing, writing, publishing and related fields, and shows them on one page in the browser.
 English jobs come first, then Hebrew ones. Remote jobs are included when they can be done from Israel.
@@ -29,19 +29,19 @@ Everything runs on this Mac: the list of jobs is stored only here.
 
 5. **Put an icon on the Desktop:**
    ```
-   ln -s ~/mia-job-search/start.command ~/Desktop/"Job search.command"
+   ln -s ~/mia-job-search/start.command ~/Desktop/"Mia Jobia.command"
    ```
 
 6. **Let its window close by itself.** In Terminal, open *Terminal > Settings > Profiles > Shell* and set *When the shell exits* to
    *Close if the shell exited cleanly*. Without this, an empty window is left behind after each use.
 
-7. **Open it:** double-click *Job search* on the Desktop. The first start takes a minute or two, because it installs what the app needs.
+7. **Open it:** double-click *Mia Jobia* on the Desktop. The first start takes a minute or two, because it installs what the app needs.
 
 If macOS says the file cannot be opened, go to *System Settings > Privacy & Security*, scroll down and click *Open Anyway*.
 
 ## Every day
 
-- Double-click *Job search*. The page opens at <http://127.0.0.1:8766>, and the first opening of the day starts a search.
+- Double-click *Mia Jobia*. The page opens at <http://127.0.0.1:8766>, and the first opening of the day starts a search.
 - Jobs appear while the search runs. The main part takes about 5 minutes. Then one slow site (Jobify360) is read for about 15 more,
   during which the page can already be used.
 - The buttons at the top filter the list by language, field and remote work.
@@ -103,7 +103,7 @@ Every push to `main` reaches the Mac at its next start, so run the tests first. 
 | `src/pages.py` | Reader of employers' own careers pages |
 | `src/discover.py` | Finds more employers: those behind relevant ads, Israeli organisations from Wikidata, and companies from the Israeli Tech Map |
 | `src/filters.py`, `src/leads.py`, `src/verify.py` | Which jobs are kept, how they are stored, and whether their links work |
-| `src/app.py`, `src/app.html` | The page |
+| `src/app.py`, `src/app.html`, `src/static/` | The page and its drawings |
 
 The repository is public and `data/` is ignored by Git. Never commit anything personal.
 

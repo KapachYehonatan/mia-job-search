@@ -16,7 +16,7 @@ jobs:
       - name: The launcher opens the app
         if: runner.os == 'macOS'
         run: |
-          ln -s "$PWD/start.command" ~/"Job search.command"
-          (cd ~ && ./"Job search.command") &
+          ln -s "$PWD/start.command" ~/"Mia Jobia.command"
+          (cd ~ && ./"Mia Jobia.command") &
           for i in {1..60}; do curl -sf http://127.0.0.1:8766/ > /dev/null && exit 0; sleep 2; done
           exit 1

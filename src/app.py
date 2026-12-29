@@ -132,7 +132,7 @@ def main():
     server = make_server("127.0.0.1", PORT, app, threaded=True)
     Thread(target=server.serve_forever, daemon=True).start()
     webbrowser.open(url)
-    print("Job search is open in the browser. Closing the page stops it, after a running search is finished.")
+    print("Mia Jobia is open in the browser. Closing the page stops it, after a running search is finished.")
     wait_until_closed(app.in_use)
 
 

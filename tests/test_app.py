@@ -1,4 +1,6 @@
 """Tests of the page's server."""
+import re
+
 import pytest
 
 from src import leads, store
@@ -50,3 +52,8 @@ def test_app_stops_after_the_page_is_closed_but_not_when_it_is_reloaded():
     states = [False, True, False, True]  # not opened yet, open, reloading, open; closed from then on
     wait_until_closed(lambda: states.pop(0) if states else False, grace=1)
     assert not states
+
+
+def test_every_drawing_on_the_page_exists(client):
+    drawings = set(re.findall(r"/static/[\w.]+", client.get("/").text))
+    assert drawings and all(client.get(path).status_code == 200 for path in drawings)
