@@ -32,7 +32,10 @@ Everything runs on this Mac: the list of jobs is stored only here.
    ln -s ~/mia-job-search/start.command ~/Desktop/"Job search.command"
    ```
 
-6. **Open it:** double-click *Job search* on the Desktop. The first start takes a minute or two, because it installs what the app needs.
+6. **Let its window close by itself.** In Terminal, open *Terminal > Settings > Profiles > Shell* and set *When the shell exits* to
+   *Close if the shell exited cleanly*. Without this, an empty window is left behind after each use.
+
+7. **Open it:** double-click *Job search* on the Desktop. The first start takes a minute or two, because it installs what the app needs.
 
 If macOS says the file cannot be opened, go to *System Settings > Privacy & Security*, scroll down and click *Open Anyway*.
 
@@ -43,7 +46,10 @@ If macOS says the file cannot be opened, go to *System Settings > Privacy & Secu
   during which the page can already be used.
 - The buttons at the top filter the list by language, field and remote work.
 - Click a title to open the ad. Click × to remove a job for good.
-- Keep the Terminal window open and the Mac awake during a search. To quit, close the Terminal window.
+- A Terminal window opens together with the page. There is nothing to do in it, only leave it open.
+- To quit, close the page. The app stops and its Terminal window closes within about 20 seconds. If a search is running,
+  it is finished first, so the window stays a while longer.
+- Keep the Mac awake during a search.
 
 What the notes beside a job mean:
 

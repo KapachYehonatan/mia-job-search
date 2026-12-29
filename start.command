@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Double-click to update and open the app. Keep this window open while using it.
+# Double-click to update and open the app. It stops by itself when its page in the browser is closed.
 cd "${0:A:h}"  # the folder of this file, also when opened through the icon on the Desktop
 
 git pull --ff-only || echo "Could not update, so the version already on this Mac opens."

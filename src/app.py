@@ -1,16 +1,18 @@
-"""Local app: one page with the new jobs, shown in the browser.
+"""Local app: one page with the new jobs, shown in the browser. Closing the page stops the app.
 
 Run: python -m src.app
 """
 import socket
 import subprocess
 import sys
+import time
 import webbrowser
 from contextlib import closing
 from pathlib import Path
-from threading import Timer
+from threading import Thread
 
-from flask import Flask, abort, jsonify, request, send_file
+from flask import Flask, Response, abort, jsonify, request, send_file
+from werkzeug.serving import make_server
 
 from src import store
 from src.collect import load_config
@@ -35,15 +37,18 @@ def read_state(connection):
 
 
 def create_app(db_path=store.DATA / "jobs.db"):
-    """Build the Flask app."""
+    """Build the Flask app. Its in_use() tells whether the page is open or a search is running."""
     app = Flask(__name__)
     links = load_config()["search_links"]
     search = {"process": None}
+    open_pages = set()
 
     def search_status():
         """Return "running", "failed" or "idle"."""
         code = search["process"].poll() if search["process"] else 0
         return "running" if code is None else "failed" if code else "idle"
+
+    app.in_use = lambda: bool(open_pages) or search_status() == "running"
 
     @app.before_request
     def refuse_other_sites():
@@ -54,6 +59,20 @@ def create_app(db_path=store.DATA / "jobs.db"):
     @app.get("/")
     def page():
         return send_file(Path(__file__).parent / "app.html", max_age=0)
+
+    @app.get("/alive")
+    def alive():
+        def beat():
+            # The page holds this answer open, so sending to it fails once the page is closed
+            page = object()
+            open_pages.add(page)
+            try:
+                while True:
+                    yield ":\n\n"
+                    time.sleep(2)
+            finally:
+                open_pages.discard(page)
+        return Response(beat(), mimetype="text/event-stream")
 
     @app.get("/log")
     def log():
@@ -84,8 +103,24 @@ def create_app(db_path=store.DATA / "jobs.db"):
     return app
 
 
+def wait_until_closed(in_use, grace=15):
+    """Wait until the page was opened and then closed, and no search is running.
+
+    Args:
+        in_use: Function that tells whether the app is in use now.
+        grace: Seconds without use before the app counts as closed, so that reloading the page does not stop it.
+    """
+    while not in_use():
+        time.sleep(0.5)
+    last_used = time.monotonic()
+    while time.monotonic() - last_used < grace:
+        time.sleep(0.5)
+        if in_use():
+            last_used = time.monotonic()
+
+
 def main():
-    """Start the app, or only open the browser when it is already running."""
+    """Run the app until its page is closed, or only open the browser when it is already running."""
     url = f"http://127.0.0.1:{PORT}"
     with socket.socket() as probe:
         running = probe.connect_ex(("127.0.0.1", PORT)) == 0
@@ -93,8 +128,12 @@ def main():
         webbrowser.open(url)
         return
     store.DATA.mkdir(exist_ok=True)
-    Timer(1, webbrowser.open, [url]).start()
-    create_app().run(port=PORT)
+    app = create_app()
+    server = make_server("127.0.0.1", PORT, app, threaded=True)
+    Thread(target=server.serve_forever, daemon=True).start()
+    webbrowser.open(url)
+    print("Job search is open in the browser. Closing the page stops it, after a running search is finished.")
+    wait_until_closed(app.in_use)
 
 
 if __name__ == "__main__":

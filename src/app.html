@@ -45,6 +45,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 const PAGE = 50;
 let S = null;  // data from the server
+const alive = new EventSource('/alive');  // the app stops when this connection ends, so when the page is closed
 const U = {filters: JSON.parse(localStorage.filters || '[]'), limit: PAGE};  // state of the page itself
 
 async function call(path, body) {
